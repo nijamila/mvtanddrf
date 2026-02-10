@@ -1,7 +1,7 @@
 {% load static %}
 {% load i18n %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ LANGUAGE_CODE }}">
 <head>
     <meta charset="UTF-8">
     <title>{% block title %}Finance Manager{% endblock %}</title>
@@ -16,8 +16,8 @@
         <nav>
             <ul>
                 {% if user.is_authenticated %}
-                    <li><a href="{% url 'dashboard' %}">Dashboard</a></li>
-                    <li><a href="{% url 'logout' %}">Logout</a></li>
+                    <li><a href="{% url 'dashboard' %}">{% trans "Dashboard" %}</a></li>
+                    <li><a href="{% url 'logout' %}">{% trans "Logout" %}</a></li>
                     <li><a href="{% url 'wallet_list' %}">{% trans "Wallets" %}</a></li>
                     <li><a href="{% url 'transaction_income_list' %}">{% trans "Income" %}</a></li>
                     <li><a href="{% url 'transaction_expense_list' %}">{% trans "Expenses" %}</a></li>

@@ -3,12 +3,6 @@ from django.contrib.auth.forms import AuthenticationForm
 from .models import User
 from django.contrib.auth.forms import UserCreationForm
 
-
-# class UserLoginForm(AuthenticationForm):
-#     username = forms.CharField(widget=forms.TextInput(attrs={'placeholder': 'Username'}))
-#     password = forms.CharField(widget=forms.PasswordInput(attrs={'placeholder': 'Password'}))
-
-
 class PhoneVerificationForm(forms.Form):
     code = forms.CharField(
         max_length=6,
